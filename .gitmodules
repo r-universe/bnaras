@@ -54,6 +54,9 @@
 [submodule "locfdr"]
 	path = locfdr
 	url = https://github.com/bnaras/locfdr
+[submodule "moreau"]
+	path = moreau
+	url = https://github.com/bnaras/moreau-r
 [submodule "openfhe.R"]
 	path = openfhe.R
 	url = https://github.com/openfheorg/openfhe.R
